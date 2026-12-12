@@ -1,39 +1,12 @@
 # Hi, I am shiftw👋 ![](https://komarev.com/ghpvc/?username=shiftw041&color=blue&style=flat-square)
 
+![Blue ASCII Stitch beside Wu Xuefei's profile and contact details](assets/neofetch.svg)
+
 <!-- neofetch:start -->
-```mermaid
----
-config:
-  flowchart:
-    htmlLabels: true
-    diagramPadding: 2
-    padding: 16
-    wrappingWidth: 1100
-  themeCSS: |
-    .fetch { border-collapse: collapse; }
-    .fetch td { padding: 0; vertical-align: top; }
-    .fetch td + td { padding-left: 18px; }
-    .fetch pre { margin: 0; font-family: Consolas, Menlo, monospace; text-align: left; white-space: pre; }
-    .fetch .stitch { width: max-content; margin-top: 16px; font-size: 9.5px; line-height: 1.45; color: #82b8f3; }
-    .fetch .details { display: grid; row-gap: 1em; width: 61ch; font: 14px/1.45 Consolas, Menlo, monospace; color: #e0ebf4; white-space: normal; }
-    .details br { display: none; }
-    .details p, .details strong { display: flex; gap: 1ch; margin: 0; text-align: right; overflow-wrap: anywhere; }
-    .details strong, .details b { color: var(--tint); font-weight: 600; }
-    .details b { order: -2; flex: none; max-width: 45%; text-align: left; }
-    .details b::after { content: ':'; }
-    .details strong::after, .details p::before { content: ''; flex: 1 0 2ch; }
-    .details strong::after { height: .7em; border-bottom: 1px dashed #778ba0; }
-    .details p::before { order: -1; height: 1.45em; background: radial-gradient(circle, #778ba0 1px, transparent 1.3px) 0 .35em / 1ch 1.45em repeat-x; }
-    .bio { --tint: #95bfff; }
-    .langs { --tint: #78cacf; }
-    .focus { --tint: #b5abeb; }
-    .contact { --tint: #8ed1b9; }
-    .stats { --tint: #95cbe8; }
----
-flowchart LR
-  accTitle: shiftw041 at GitHub
-  accDescr: A blue ASCII Stitch with raised paws beside Wu Xuefei's profile and contact details.
-  terminal["<table class='fetch'><tr><td><pre class='stitch'>                                                    .*.
+<!--
+```html
+<pre class='stitch'>
+                                                    .*.
                                                    /   `.
                                                   /      \
                                                   !       `.
@@ -58,7 +31,9 @@ flowchart LR
             `-._                      `F      .-'
                 `----..___            '       \
                           `-.                  `.
-                            !                    \</pre></td><td><div class='details'>
+                            !                    \
+</pre>
+<div class='details'>
 <div class='bio'>
 <strong>shiftw041@github</strong>
 <p><b>Name</b> Wu Xuefei</p>
@@ -69,6 +44,7 @@ flowchart LR
 </div>
 
 <div class='langs'>
+<strong>Languages</strong>
 <p><b>Language.Programming</b> C++, Python, Java</p>
 <p><b>Language.Computer</b> HTML, CSS, SQL, YAML</p>
 <p><b>Language.Real</b> Chinese, English</p>
@@ -84,11 +60,11 @@ flowchart LR
 <strong>Contact</strong>
 <p><b>Email</b> shiftw041@qq.com</p>
 <p><b>Website</b> shiftw041.github.io/site/</p>
-<p><b>Blog</b> https://www.cnblogs.com/sinclaire</p>
+<p><b>Blog</b> cnblogs.com/sinclaire</p>
 </div>
-</div></td></tr></table>"]
-  style terminal fill:#141e2a,stroke:#2d4054,stroke-width:1px
+</div>
 ```
+-->
 <!-- neofetch:end -->
 
 ## About Me
