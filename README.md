@@ -69,7 +69,6 @@ flowchart LR
 </div>
 
 <div class='langs'>
-<strong>Languages</strong>
 <p><b>Language.Programming</b> C++, Python, Java</p>
 <p><b>Language.Computer</b> HTML, CSS, SQL, YAML</p>
 <p><b>Language.Real</b> Chinese, English</p>
