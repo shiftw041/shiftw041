@@ -1,6 +1,8 @@
 # Hi, I am shiftw👋 ![](https://komarev.com/ghpvc/?username=shiftw041&color=blue&style=flat-square)
 
+<!--
 ![Blue ASCII Stitch beside Wu Xuefei's profile and contact details](assets/neofetch.svg)
+-->
 
 <!-- neofetch:start -->
 <!--
