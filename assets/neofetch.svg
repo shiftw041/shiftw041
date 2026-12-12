@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="830" height="408" viewBox="0 0 830 408" role="img" aria-labelledby="title desc">
   <title id="title">shiftw041@github — Neofetch</title>
   <desc id="desc">A blue Stitch drawn in monospaced characters beside Wu Xuefei’s profile and GitHub activity.</desc>
-  <rect x="1" y="1" width="828" height="406" rx="13" fill="#0c1524" stroke="#31445d"/>
-  <path fill="#142239" d="M14 2h802q12 0 12 12v23H2V14Q2 2 14 2Z"/>
-  <path stroke="#2a3b51" d="M2 37h826"/>
-  <g><circle cx="21" cy="20" r="4" fill="#fa8d95"/><circle cx="36" cy="20" r="4" fill="#f0c67d"/><circle cx="51" cy="20" r="4" fill="#89c7a9"/></g>
+  <rect x="1" y="1" width="828" height="406" rx="13" fill="#0c1524" stroke="#31445d" />
+  <path fill="#142239" d="M14 2h802q12 0 12 12v23H2V14Q2 2 14 2Z" />
+  <path stroke="#2a3b51" d="M2 37h826" />
+  <g><circle cx="21" cy="20" r="4" fill="#fa8d95" /><circle cx="36" cy="20" r="4" fill="#f0c67d" /><circle cx="51" cy="20" r="4" fill="#89c7a9" /></g>
   <g font-family="Consolas, DejaVu Sans Mono, monospace">
   <text x="415" y="24" text-anchor="middle" fill="#abbcd4" font-size="13">~/profile</text>
   <text x="25" y="66" font-size="15" fill="#dce8f6"><tspan fill="#86d9bb">$</tspan> neofetch --ascii stitch</text>
@@ -444,7 +444,7 @@
   </g>
   <g font-size="16" fill="#e1edfb">
   <text x="409" y="107" font-size="23" font-weight="bold" fill="#8dccff">shiftw041<tspan fill="#97a8c0">@</tspan><tspan fill="#bba8ff">github</tspan></text>
-  <path stroke="#35465c" stroke-dasharray="4 4" d="M409 123h363 M409 270h363"/>
+  <path stroke="#35465c" stroke-dasharray="4 4" d="M409 123h363 M409 270h363" />
   <text x="409" y="153" fill="#88c9ff">Name</text>
   <text x="531" y="153">Wu Xuefei</text>
   <text x="409" y="178" fill="#88c9ff">Host</text>
@@ -460,18 +460,18 @@
   <text x="409" y="317" fill="#88c9ff">Stars earned</text>
   <text x="531" y="317" id="star-count">12</text>
   <text x="409" y="342" fill="#88c9ff">Commits / yr</text>
-  <text x="531" y="342" id="commit-count">—</text>
+  <text x="531" y="342" id="commit-count">187</text>
   </g>
   <g>
-    <rect x="409" y="365" width="20" height="12" fill="#294673"/>
-    <rect x="429" y="365" width="20" height="12" fill="#3d6bb0"/>
-    <rect x="449" y="365" width="20" height="12" fill="#4c94d9"/>
-    <rect x="469" y="365" width="20" height="12" fill="#84c9ff"/>
-    <rect x="489" y="365" width="20" height="12" fill="#b9dfff"/>
-    <rect x="509" y="365" width="20" height="12" fill="#b9a4eb"/>
-    <rect x="529" y="365" width="20" height="12" fill="#d79bcf"/>
-    <rect x="549" y="365" width="20" height="12" fill="#eaadcb"/>
+    <rect x="409" y="365" width="20" height="12" fill="#294673" />
+    <rect x="429" y="365" width="20" height="12" fill="#3d6bb0" />
+    <rect x="449" y="365" width="20" height="12" fill="#4c94d9" />
+    <rect x="469" y="365" width="20" height="12" fill="#84c9ff" />
+    <rect x="489" y="365" width="20" height="12" fill="#b9dfff" />
+    <rect x="509" y="365" width="20" height="12" fill="#b9a4eb" />
+    <rect x="529" y="365" width="20" height="12" fill="#d79bcf" />
+    <rect x="549" y="365" width="20" height="12" fill="#eaadcb" />
   </g>
-  <text x="25" y="387" fill="#86d9bb" font-size="14">$</text><rect x="41" y="375" width="8" height="13" fill="#bcd1e6"/>
+  <text x="25" y="387" fill="#86d9bb" font-size="14">$</text><rect x="41" y="375" width="8" height="13" fill="#bcd1e6" />
   </g>
 </svg>
