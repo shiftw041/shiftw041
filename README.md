@@ -96,5 +96,5 @@ Click **[💻 HERE](https://www.cnblogs.com/sinclaire)** or **[💻 SITE](https:
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=shiftw041&layout=compact&theme=dark&card_width=445)
 
 <!-- 经典四合一统计卡：Stars / Commits / PRs / Issues -->
-![](https://github-readme-stats.vercel.app/api?username=shiftw041&show_icons=true&theme=tokyonight&count_private=true)
+<!-- ![](https://github-readme-stats.vercel.app/api?username=shiftw041&show_icons=true&theme=tokyonight&count_private=true) -->
 
